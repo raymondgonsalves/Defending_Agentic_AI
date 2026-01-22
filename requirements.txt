@@ -1,0 +1,9 @@
+openai>=1.0.0
+azure-identity>=1.16.0
+azure-monitor-query>=1.4.0
+pandas>=2.0.0
+requests>=2.31.0
+colorama>=0.4.6
+python-dotenv>=1.0.1
+jsonschema>=4.22.0
+tiktoken==0.12.0
